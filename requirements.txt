@@ -1,0 +1,4 @@
+wgpu>=0.33
+rendercanvas>=3.0
+glfw>=2.8
+numpy>=2.0
